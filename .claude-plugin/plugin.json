@@ -1,0 +1,12 @@
+{
+  "name": "coding-claude-code",
+  "version": "0.1.0",
+  "description": "Claude Code coding-agent adapter bootstrap for rein.",
+  "category": "codingAgent",
+  "daemonApiVersion": "rein.v1",
+  "capabilities": {
+    "patch.apply": "true",
+    "pull_request": "true",
+    "shell.exec": "true"
+  }
+}
